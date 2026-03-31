@@ -1,0 +1,10 @@
+name = input(" Melina ")
+
+print(f"Hej {name}! Välkommen till din första kod på GitHub 🚀")
+
+age = int(input("23 "))
+
+if age >= 18:
+    print("Du är vuxen 😎")
+else:
+    print("Du är ung, men på väg 💪")
